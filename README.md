@@ -92,4 +92,5 @@ If you find this application useful consider awarding it a ⭐, it is a great wa
 See also the complete family of extensions
 - [gh-s](https://github.com/gennaro-tedesco/gh-s) to search for repositories with interactive prompt
 - [gh-f](https://github.com/gennaro-tedesco/gh-f) to snap around your git workflow with `fzf`
+- [gh-radar](https://github.com/gennaro-tedesco/gh-radar) your github activity on the radar
 
